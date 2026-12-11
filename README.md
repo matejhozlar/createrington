@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has moved to **[Createrington/app](https://github.com/Createrington/app)** and is no longer updated.
+
 <div align="center">
 
 <img src="screenshots/readme/banner.png" alt="Createrington" width="100%">
